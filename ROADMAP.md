@@ -28,5 +28,5 @@
 
 ## 🔗 Referências
 
-- Certificações e resumos de estudo: [certifications](https://github.com/vitones123/certifications)
-- Laboratórios práticos: [homelab](https://github.com/vitones123/homelab)
+- Certificações e resumos de estudo: [certifications](https://github.com/vitorcardoso-ti/certifications)
+- Laboratórios práticos: [homelab](https://github.com/vitorcardoso-ti/homelab)
